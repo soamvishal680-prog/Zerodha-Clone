@@ -21,17 +21,17 @@ import React from "react";
                 All rights reserved.
               </p>
               <div className="d-flex justify-content-start mt-3 gap-3 " >
-                <span><a href="#"><i class="fa-brands fa-x-twitter"></i></a></span>
-                <span className="social-media-logo"><a href="#"><i class="fa-brands fa-square-facebook >"></i></a></span>
-                <span className="social-media-logo"><a href="#" ><i class="fa-brands fa-instagram >"></i></a></span>
-                <span className="social-media-logo"><a href="#" ><i class="fa-brands fa-linkedin-in >"></i></a></span>
+                <span><a href="#"><i className="fa-brands fa-x-twitter"></i></a></span>
+                <span className="social-media-logo"><a href="#"><i className="fa-brands fa-square-facebook "></i></a></span>
+                <span className="social-media-logo"><a href="#" ><i className="fa-brands fa-instagram "></i></a></span>
+                <span className="social-media-logo"><a href="#" ><i className="fa-brands fa-linkedin-in "></i></a></span>
                 
               </div>
               <hr className="border-secondary opacity-17" />
               <div className="d-flex justify-content-start mt-3 gap-3" >
-              <span><a href="#"><i class="fa-brands fa-youtube"></i></a></span>
-              <span><a href="#"><i class="fa-brands fa-whatsapp"></i></a></span>
-              <span className="social-media-logo"><a href="#"><i class="fa-brands fa-telegram >"></i></a></span>
+              <span><a href="#"><i className="fa-brands fa-youtube"></i></a></span>
+              <span><a href="#"><i className="fa-brands fa-whatsapp"></i></a></span>
+              <span className="social-media-logo"><a href="#"><i className="fa-brands fa-telegram >"></i></a></span>
               </div>
             
               <div className="d-flex mt-3 justify-content-start ">

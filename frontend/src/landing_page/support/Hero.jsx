@@ -8,7 +8,7 @@ export default function Hero(){
            
 </div>
 <div className="position-relative mb-4">
-    <i class="fa-solid fa-magnifying-glass text-muted position-absolute top-50  start-0 ms-3 translate-middle" style={{paddingLeft:"20px"}}></i>
+    <i className="fa-solid fa-magnifying-glass text-muted position-absolute top-50  start-0 ms-3 translate-middle" style={{paddingLeft:"20px"}}></i>
  <input style={{paddingLeft:"50px"}} type="text" className="form-control py-3 text-muted" placeholder=" Eg: How do I open my account, How do i activate F&O...
             
 " />
