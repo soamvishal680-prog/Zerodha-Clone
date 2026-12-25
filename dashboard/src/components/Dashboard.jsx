@@ -26,7 +26,7 @@ const Dashboard = () => {
       window.history.replaceState({}, document.title, "/");
     } else if (!sessionStorage.getItem("token")) {
       // 3. अगर न URL में token है और न sessionStorage में, तो वापस Login पेज पर भेज दें
-      window.location.href = "http://localhost:5173/login"; // अपना frontend port चेक करें
+      window.location.href = "https://zerodha-frontend-vjbd.onrender.com/login"; // अपना frontend port चेक करें
     }
   }, []);
 
