@@ -16,7 +16,7 @@ export default function Login() {
       });
       if(res.data.success || res.status === 200){
         const token = res.data.token || "logged in"
-        window.location.href = `http://localhost:3000?token=${token}`
+        window.location.href = `https://zerodha-dashboard-1e3d.onrender.com?token=${token}`
       }else{
         alert(res.data.message || "Login Failed!")
       }

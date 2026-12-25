@@ -18,7 +18,7 @@ export default function Signup() {
             email,
             password,
         });
-        window.location.href = `http://localhost:3000?token=${res.data.token}`;
+        window.location.href = `https://zerodha-dashboard-1e3d.onrender.com?token=${res.data.token}`;
      }catch(err){
          setError(err.response?.data?.message || "Signup failed"); 
      }
