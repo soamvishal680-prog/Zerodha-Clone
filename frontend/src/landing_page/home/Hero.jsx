@@ -5,7 +5,7 @@ import {Link} from "react-router-dom"
     return (
       <div className="container p-5">
         <div className="row">
-         <img src='media/homeHero.png' alt="Hero Image" className="mb-5 mt-5  d-block ms-auto" 
+         <img src='/media/homeHero.png' alt="Hero Image" className="mb-5 mt-5  d-block ms-auto" 
          style={{
           width:"90%",
           display:"block",
