@@ -13,7 +13,7 @@ export default function Signup() {
      setError("");
 
      try{
-        const res = await axios.post("http://localhost:3002/signup",{
+        const res = await axios.post("https://zerodha-clone-oa16.onrender.com/signup",{
             name,
             email,
             password,
