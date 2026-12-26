@@ -4,7 +4,7 @@ import React from "react";
     return (
       <div className="container mt-5">
         <div className="row">
-        <div className="col-6">
+        <div className="col-md-6 col-12">
           <h1 className="fs-3 mt-5 mb-5 text-start text-muted">Trust with confidence</h1>
           
             <h2 className="fs-5 mt-4  text-start text-muted">Customer-first always</h2>
@@ -22,7 +22,7 @@ import React from "react";
             <p className="text-muted lh-lg mb-3">With initiatives like <a href="">Nudge</a> and <a href=" ">Kill Switch</a>, we don't just facilitate transactions, but actively help you do better with your money.</p>
              
         </div>
-        <div className="col-6">
+        <div className="col-md-6 col-12 mt-md-0 mt-4">
           <img src="media/ecosystem.png" alt="" style={{width:"100%"}} />
       
         <a href="">Explore our products<i className="fa-solid fa-arrow-right arrow"></i></a> &nbsp; &nbsp;
