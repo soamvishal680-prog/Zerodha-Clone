@@ -4,15 +4,9 @@ import React from "react";
     return (
       <div >
         <footer> 
-         <div className= "container mt-5 border-top" style={{
-         position: "relative",
-           bottom: 0,
-           left: 0,
-           width: "100%"
-          
-           }}>
+         <div className= "container mt-5 border-top" >
           <div className="row mt-4">
-            <div className="col-3 -">
+            <div className="col-lg-3 col-12">
               <img src="media/logo.svg" alt="" style={{width:"50%"}} className="float-start" />
 
               <p className="text-muted mt-4 text-start " style={{fontSize:"13px"}}>
@@ -40,9 +34,9 @@ import React from "react";
               </div>
             </div>
             
-            <div className="col-9 support-links">
+            <div className="col-lg-9 col-12 support-links">
               <div className="row ">
-              <div className="col-3">
+              <div className="col-md-3 col-6">
                 <h5 className="text-start mb-3 f-h1">Account</h5>
                  <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start  ">Open demat account</a>
                   <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">NRI demat account</a>
@@ -53,7 +47,7 @@ import React from "react";
                   <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Fund transfer</a>
                   <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">MTF</a>
               </div>
-              <div className="col-3">
+              <div className="col-md-3 col-6">
                 <h5 className="text-start mb-3 f-h1">Support</h5>
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Contact us</a>
                   <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Support portal</a>
@@ -64,7 +58,7 @@ import React from "react";
                   <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Z-Connect blog</a>
                    <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Downloads</a>
               </div>
-              <div className="col-3">
+              <div className="col-md-3 col-6">
                 <h5 className="text-start mb-3 f-h1">Company</h5>
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">About</a>
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Philosophy</a>
@@ -75,7 +69,7 @@ import React from "react";
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Open source</a>
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Referral program</a>
               </div>
-              <div className="col-3">
+              <div className="col-md-3 col-6">
                 <h5 className="text-start mb-3 f-h1">Quick links</h5>
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Upcoming IPOs</a>
                 <a href="#" className="text-muted d-block text-decoration-none mb-3 text-start ">Brokerage charges</a>
@@ -111,7 +105,7 @@ Investments in securities market are subject to market risks; read all the relat
  <br />
 <p>  Fixed deposit products offered on this platform are third-party products (TPP) and are not Exchange traded products. These are offered through Blostem Fintech Private Limited. Zerodha Broking Limited (SEBI Registration No.: INZ000031633) is acting solely as a distributor for these products. Any disputes arising with respect to such distribution activity will not have access to SEBI SCORES/ODR, Exchange Investor Grievance Redressal Forum, or Arbitration mechanism. Fixed deposits are regulated by the Reserve Bank of India (RBI).</p>
 </div>
-<div className="footer-last gap-3 d-flex justify-content-center mt-3 mb-3  ">
+<div className="footer-last gap-3 d-flex flex-wrap justify-content-center mt-3 mb-3  ">
   <span><a href="">NSE</a> </span>
   <span><a href="">BSE</a></span>
   <span><a href="">MCX</a></span>
